@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Hemalatha 👋
 
-<!--
-**Hemalatha102/Hemalatha102** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Software Developer | MCA Student
 
-Here are some ideas to get you started:
+- 🎓 Currently pursuing MCA at GITAM School of Science
+- 💻 Interested in Frontend Development and Full Stack Development
+- 🌱 Learning Java, SQL, MongoDB, and Node.js
+- 🚀 Built projects like PixelAlchemy and Butterfly vs The Crazy Garden
+- 📫 Email: hemalathakathiripalli21@gmail.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Technical Skills
+
+**Frontend:** HTML, CSS, JavaScript, React.js, Bootstrap
+
+**Programming:** Java, C++
+
+**Backend:** Node.js
+
+**Database:** SQL, MongoDB
+
+**Tools:** Git, GitHub, VS Code
+
+### 🚀 My Projects
+
+- [PixelAlchemy](https://github.com/Hemalatha102/PixelAlchemy)
+- [Butterfly vs The Crazy Garden](https://github.com/Hemalatha102/ButterflyGraphicalGame)
+- [Event Management Website](https://github.com/Hemalatha102/Event-management)
+
+### 🔗 Connect With Me
+
+- [LinkedIn](https://www.linkedin.com/in/kattiripalli-hemalatha-508839389/)
+- [GitHub](https://github.com/Hemalatha102)
+
+---
+
+⭐ Thanks for visiting my profile!
